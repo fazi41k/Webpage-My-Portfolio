@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fazi's Personal Profile</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        main, aside, section, footer {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+            background-color: #fff;
+            margin-top: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+
+        h1, h2 {
+            color: #444;
+        }
+
+        img {
+            max-width: 150px;
+            border-radius: 50%;
+            display: block;
+            margin: 10px 0;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        form input, form button {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        form button {
+            background-color: #333;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background-color: #555;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.9em;
+            background-color: #222;
+            color: #fff;
+            padding: 10px;
+            margin-top: 30px;
+        }
+
+        hr {
+            border: none;
+            height: 1px;
+            background: #ccc;
+            margin: 30px 0;
+        }
+
+        aside {
+            background-color: #e0f7fa;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Fazi Malik</h1>
+        <nav>
+            <ul>
+                <li><a href="https://www.linkedin.com/feed/?trk=guest_homepage-basic_google-one-tap-submit">About Me</a></li>
+                <li><a href="https://www.linkedin.com/in/fazi-malik-42597736a/">Skills</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- About Me Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <h3>Student | Tech Enthusiast</h3>
+            <p>Hello! I'm <strong>Fazi</strong>, currently pursuing BS in Electrical Technology. I'm passionate about <em>web development</em> and modern technology.</p>
+            <img src="fazi.jpg.jpg" alt="Fazi's Photo">
+        </section>
+
+        <hr>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2>Skills</h2>
+            <p>Here are some of the technologies I’m learning:</p>
+            <ul>
+                <li>HTML5 & CSS3</li>
+                <li>JavaScript</li>
+                <li>SQL & Databases</li>
+                <li>Git & GitHub</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio">
+            <h2>Portfolio</h2>
+
+            <article>
+                <h3>Taskly – Task Management App</h3>
+                <p>I built a simple task management app called <strong>Taskly</strong> using HTML, CSS, and JavaScript. It helps users organize their to-do lists efficiently.</p>
+            </article>
+
+            <article>
+                <h3>Responsive Landing Page</h3>
+                <p>This project showcases my front-end design skills using responsive layout techniques and modern styling.</p>
+            </article>
+        </section>
+    </main>
+
+    <!-- Sidebar or Aside section -->
+    <aside>
+        <h2>Fun Fact</h2>
+        <p>"The best way to learn is by doing."</p>
+    </aside>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form action="#" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message:</label>
+            <input type="text" id="message" name="message" required>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Fazi Malik | Email: fazi@example.com</p>
+    </footer>
+
+</body>
+</html>
