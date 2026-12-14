@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Personal portfolio page of Fazi Malik - student, web developer and tech enthusiast.">
+    <title>Fazi Malik | Personal Profile</title>
+    <style>
+        :root {
+            --ink: #333;
+            --muted: #666;
+            --paper: #fff;
+            --page: #f4f4f4;
+            --accent: #0b6e75;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0 16px;
+            background-color: var(--page);
+            color: var(--ink);
+        }
+
+        header {
+            background-color: var(--ink);
+            color: #fff;
+            padding: 20px 16px;
+            text-align: center;
+            margin: 0 -16px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px 24px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover,
+        nav a:focus-visible { text-decoration: underline; }
+
+        main, aside, section, footer {
+            padding: 20px;
+            max-width: 900px;
+            margin: 20px auto 0;
+            background-color: var(--paper);
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+        }
+
+        footer { background-color: var(--ink); color: #fff; }
+
+        h1, h2 { color: #444; }
+        header h1 { color: #fff; margin: 0; }
+
+        img {
+            max-width: 150px;
+            width: 100%;
+            height: auto;
+            border-radius: 50%;
+            display: block;
+            margin: 10px 0;
+        }
+
+        ul { padding-left: 20px; }
+
+        form label { font-weight: bold; }
+
+        form input,
+        form textarea,
+        form button {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font: inherit;
+        }
+
+        form button {
+            background-color: var(--accent);
+            color: #fff;
+            border: none;
+            cursor: pointer;
+        }
+
+        form button:hover { background-color: #095a60; }
+
+        footer {
+            text-align: center;
+            font-size: 0.9em;
+            margin-top: 30px;
+        }
+
+        hr {
+            border: none;
+            height: 1px;
+            background: #ccc;
+            margin: 30px 0;
+        }
+
+        aside {
+            background-color: #e0f7fa;
+            font-style: italic;
+        }
+
+        @media (max-width: 600px) {
+            main, aside, section, footer { padding: 16px; }
+            header { padding: 16px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Fazi Malik</h1>
+        <nav aria-label="Main">
+            <ul>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <h3>Student | Tech Enthusiast</h3>
+            <p>Hello! I'm <strong>Fazi</strong>, currently pursuing a BS in Electrical Technology. I'm passionate about <em>web development</em> and modern technology.</p>
+            <img src="profile.jpg" alt="Portrait of Fazi Malik" width="150" height="150">
+        </section>
+
+        <hr>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <p>Here are some of the technologies I'm learning:</p>
+            <ul>
+                <li>HTML5 &amp; CSS3</li>
+                <li>JavaScript</li>
+                <li>SQL &amp; Databases</li>
+                <li>Git &amp; GitHub</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section id="portfolio">
+            <h2>Portfolio</h2>
+
+            <article>
+                <h3>Taskly &mdash; Task Management App</h3>
+                <p>A simple task management app built with HTML, CSS and JavaScript that helps users organise their to-dos.</p>
+            </article>
+
+            <article>
+                <h3>Responsive Landing Page</h3>
+                <p>A front-end exercise in responsive layout techniques and modern styling.</p>
+            </article>
+        </section>
+    </main>
+
+    <aside>
+        <h2>Fun Fact</h2>
+        <p>"The best way to learn is by doing."</p>
+    </aside>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="contact-form" novalidate>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button type="submit">Submit</button>
+            <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Fazi Malik</p>
+    </footer>
+
+    <script>
+        // Static page: validate the fields and hand off to the visitor's mail client.
+        document.getElementById("contact-form").addEventListener("submit", function (event) {
+            event.preventDefault();
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const message = document.getElementById("message").value.trim();
+            const status = document.getElementById("form-status");
+
+            if (!name || !email || !message) {
+                status.textContent = "Please fill in your name, email and message.";
+                return;
+            }
+
+            status.textContent = "Opening your email app...";
+            const subject = encodeURIComponent("Portfolio contact from " + name);
+            const body = encodeURIComponent(message + "\n\nFrom: " + name + " (" + email + ")");
+            window.location.href = "mailto:fazi@example.com?subject=" + subject + "&body=" + body;
+        });
+    </script>
+
+</body>
+</html>
